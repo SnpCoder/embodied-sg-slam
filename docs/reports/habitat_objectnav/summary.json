@@ -1,0 +1,52 @@
+[
+  {
+    "condition_key": "gt_oracle_clean",
+    "condition_label": "GT-Oracle (Clean)",
+    "episodes": 15,
+    "sr_pct": 46.7,
+    "spl": 0.456,
+    "mean_ate_rmse_m": 0.0,
+    "mean_coverage_m2": 28.37,
+    "mean_steps": 37.0
+  },
+  {
+    "condition_key": "vo_pnp_clean",
+    "condition_label": "VO-PnP (Clean)",
+    "episodes": 15,
+    "sr_pct": 53.3,
+    "spl": 0.452,
+    "mean_ate_rmse_m": 0.1542,
+    "mean_coverage_m2": 34.91,
+    "mean_steps": 51.5
+  },
+  {
+    "condition_key": "full_slam_clean",
+    "condition_label": "Embodied-SG-SLAM (Clean)",
+    "episodes": 15,
+    "sr_pct": 46.7,
+    "spl": 0.456,
+    "mean_ate_rmse_m": 0.0573,
+    "mean_coverage_m2": 29.38,
+    "mean_steps": 41.0
+  },
+  {
+    "condition_key": "vo_pnp_corrupt",
+    "condition_label": "VO-PnP (Corrupted)",
+    "episodes": 15,
+    "sr_pct": 26.7,
+    "spl": 0.195,
+    "mean_ate_rmse_m": 0.4292,
+    "mean_coverage_m2": 35.57,
+    "mean_steps": 63.8
+  },
+  {
+    "condition_key": "full_slam_corrupt",
+    "condition_label": "Embodied-SG-SLAM (Corrupted)",
+    "episodes": 15,
+    "sr_pct": 46.7,
+    "spl": 0.375,
+    "mean_ate_rmse_m": 0.3669,
+    "mean_coverage_m2": 29.93,
+    "mean_steps": 52.3
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "icp": {
+    "num_pairs": 25,
+    "pts_per_cloud": 3971,
+    "python_mean_ms": 30.97,
+    "cpp_mean_ms": 6.1,
+    "speedup": 5.1,
+    "mean_pose_diff_mm": 0.192
+  },
+  "local_ba": {
+    "num_keyframes": 8,
+    "num_landmarks": 75,
+    "num_observations": 182,
+    "python_mean_ms": 790.32,
+    "cpp_mean_ms": 5.28,
+    "speedup": 149.6,
+    "python_final_rmse_px": 10.918,
+    "cpp_final_rmse_px": 2.661
+  }
+}

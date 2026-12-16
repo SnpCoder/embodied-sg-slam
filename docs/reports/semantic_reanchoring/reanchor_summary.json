@@ -1,0 +1,88 @@
+[
+  {
+    "sequence": "fr1_desk",
+    "objects_no_loop": 24,
+    "objects_with_reanchor": 12,
+    "loop_events": 10,
+    "merged_ghost_duplicates": 24,
+    "mean_reanchor_ms": 4.03,
+    "mean_centroid_shift_cm": 4.18,
+    "max_centroid_shift_cm": 14.66,
+    "spatial_edges": 47,
+    "sample_queries": {
+      "chair": {
+        "matched_label": "chair",
+        "score": 0.504,
+        "centroid_w": [
+          -2.05,
+          -0.139,
+          1.114
+        ],
+        "n_obs": 2
+      },
+      "monitor": {
+        "matched_label": "tv",
+        "score": 0.308,
+        "centroid_w": [
+          -0.585,
+          0.331,
+          0.692
+        ],
+        "n_obs": 529
+      },
+      "keyboard": {
+        "matched_label": "laptop",
+        "score": 0.304,
+        "centroid_w": [
+          -1.484,
+          -0.208,
+          1.238
+        ],
+        "n_obs": 200
+      }
+    }
+  },
+  {
+    "sequence": "fr1_room",
+    "objects_no_loop": 56,
+    "objects_with_reanchor": 31,
+    "loop_events": 15,
+    "merged_ghost_duplicates": 41,
+    "mean_reanchor_ms": 10.65,
+    "mean_centroid_shift_cm": 7.29,
+    "max_centroid_shift_cm": 154.55,
+    "spatial_edges": 145,
+    "sample_queries": {
+      "chair": {
+        "matched_label": "chair",
+        "score": 0.582,
+        "centroid_w": [
+          0.032,
+          0.179,
+          0.916
+        ],
+        "n_obs": 37
+      },
+      "monitor": {
+        "matched_label": "tv",
+        "score": 0.316,
+        "centroid_w": [
+          0.472,
+          -0.663,
+          1.574
+        ],
+        "n_obs": 63
+      },
+      "keyboard": {
+        "matched_label": "keyboard",
+        "score": 0.635,
+        "centroid_w": [
+          1.971,
+          0.694,
+          -0.422
+        ],
+        "n_obs": 104
+      }
+    }
+  }
+]
